@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 195456,
-    "path": "\\\\?\\C:\\github\\poiesis\\airlie-beach-lagoon-esplanade\\dist\\airlie-beach-lagoon-esplanade.10d",
+    "path": "\\/?/<workspace>/poiesis/airlie-beach-lagoon-esplanade/dist/airlie-beach-lagoon-esplanade.10d",
     "sha256": "268cc6b6a8c17097c463c9dc7247309f970046c2430bac210fdd4937a1555e39"
   },
   "textures": {
