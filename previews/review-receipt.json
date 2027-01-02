@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 777216,
-    "path": "\\\\?\\C:\\github\\poiesis\\airlie-beach-lagoon-esplanade\\dist\\airlie-beach-lagoon-esplanade.10d",
+    "path": "airlie-beach-lagoon-esplanade/dist/airlie-beach-lagoon-esplanade.10d",
     "sha256": "fe63d8dcc95711a6648c116b57d6f12cefd975a284134488720d8350ad739df0"
   },
   "textures": {
     "asset_key": "outputs/airlie-beach-lagoon-esplanade.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\poiesis\\airlie-beach-lagoon-esplanade\\dist\\airlie-beach-lagoon-esplanade.hmc",
+    "hmc_path": "airlie-beach-lagoon-esplanade/dist/airlie-beach-lagoon-esplanade.hmc",
     "hmc_sha256": "445aae7997863c6c387b4f61737210cfca113b4513ed6ab6e70ca19915b61a73",
     "requested": 0,
     "resident": 0
